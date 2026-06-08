@@ -1,3 +1,7 @@
+> **Atribuição / Attribution:** Mirror do trabalho original de **Jesse Vincent** ([@obra](https://github.com/obra)). Projeto original: [obra/superpowers](https://github.com/obra/superpowers), licença MIT. Todo o crédito autoral é dele — este repositório apenas mantém disponível na conta [@piemauro](https://github.com/piemauro), com a LICENSE original e o histórico de commits preservados.
+
+---
+
 # Superpowers
 
 Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
